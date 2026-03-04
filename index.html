@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Score Calculator | let the computer rate your love power</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            background: rgb(48, 5, 5);
+            width: 100%;
+            padding: 15px;
+            gap:1rem;
+        }
+        h1{
+            color:white;
+            text-align: center;
+        }
+        .result{
+           text-align: center;
+           max-width: 300px;
+           padding: 20px;
+           height: 150px;
+           background: black;
+           color:white;
+           border-radius: 15px;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Love Score Calculator</h1>
+<div class="result">Result</div>
+<script>
+
+const result = document.querySelector('.result')
+
+let myLoverName = prompt("What's your crush or lover's name?")
+let myName = prompt("What's your name?")
+let lovePercentage = Math.floor((Math.random() *99.9));
+if(lovePercentage >= 70){
+ result.innerHTML = "The love score for " + myLoverName + " and  " + " you " + myName  + " is " + lovePercentage +"%"  + " The love between yall is so strong "
+}else if(lovePercentage < 70 && lovePercentage > 60 ){
+    result.innerHTML = "The love score for " + myLoverName + " and "  + " you "+ myName + " is " + lovePercentage +"%"  + " Powerful Love haha "
+}else{
+    result.innerHTML = "The love score for " + myLoverName + " and " + " you " + myName + " is " + lovePercentage +"%"  + " Jeez yall should love each other more "
+}
+</script>
+</body>
+</html>
